@@ -1,0 +1,28 @@
+{
+  "name": "finallbackend",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy --minify",
+    "cf-typegen": "wrangler types --env-interface CloudflareBindings"
+  },
+  "dependencies": {
+    "@anuragghosh/radheradhe": "^1.0.0",
+    "@prisma/adapter-pg": "^7.4.1",
+    "@prisma/client": "^7.4.1",
+    "@prisma/extension-accelerate": "^3.0.1",
+    "@types/ws": "^8.18.1",
+    "env": "^0.0.2",
+    "hono": "^4.12.1",
+    "install": "^0.13.0",
+    "npm": "^11.10.1",
+    "pg": "^8.18.0",
+    "ws": "^8.19.0",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.16.0",
+    "prisma": "^7.4.1",
+    "wrangler": "^4.4.0"
+  }
+}
